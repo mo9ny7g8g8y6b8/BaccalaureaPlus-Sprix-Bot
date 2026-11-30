@@ -1,0 +1,7 @@
+# Never commit real secrets or send them in chat.
+TELEGRAM_BOT_TOKEN=add_your_bot_token_in_host_secrets
+MODE=webhook
+WEBHOOK_SECRET=generate_a_private_1_to_256_character_secret
+# Render sets RENDER_EXTERNAL_URL automatically; otherwise set WEBHOOK_URL.
+# WEBHOOK_URL=https://your-service.example.com
+BANK_PATH=bank_questions_answers.json
